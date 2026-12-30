@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Netlify local state
+.netlify/
+
+# Environment / secrets
+.env
+.env.*
+
+# Private / patient folders (never commit patient data)
+private/
+reports/
+patients/
